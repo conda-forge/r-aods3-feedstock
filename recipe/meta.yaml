@@ -3,7 +3,7 @@
 
 package:
   name: r-aods3
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1fc6d3cd951072a65a1983eeef2fd6dd79cf9dc2e40d753b49709f7103c7b1db
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
